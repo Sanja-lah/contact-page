@@ -2,7 +2,7 @@
 
 A simple contact form built with React.
 
-![Contact Page Screenshot](./screenshots/app.jpg)
+![Contact Page Screenshot](./screenshots/App.png)
 
 This project was created as a beginner React project to practice working with forms, state, and basic user interaction.
 
