@@ -1,0 +1,25 @@
+.page-container {
+  max-width: 500px;
+  margin: 200px auto;
+}
+
+.form-card {
+  margin-top: 20px;
+  padding: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.form-title {
+  margin-top: 0;
+}
+
+.success-message {
+  color: green;
+  margin-bottom: 12px;
+}
+
+.form-field {
+  margin-bottom: 12px;
+}
